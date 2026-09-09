@@ -1,5 +1,5 @@
 ## Proyecto Motos
-Este proyecto es una aplicacion que crearar y gestionara 75 plazas en Bogota
+Este proyecto es una aplicacion que crearar y gestionara 75 placas en Bogota
 ## Componentes tecnicos
 * Lenguaje Java
 * JDK 26 
