@@ -1,2 +1,1 @@
-## Mapa conceptual
-<img width="815" height="190" alt="diagramaMotos" src="https://github.com/user-attachments/assets/be7db446-44e3-45e0-974b-7aecce13bd90" />
+<img width="868" height="455" alt="image" src="https://github.com/user-attachments/assets/a729c33f-5d31-4e1d-8e5a-54d46e035185" />
